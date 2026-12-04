@@ -29,7 +29,7 @@ namespace WinFormsApp1
             txtTelephoneNo2.Text = txtTelephoneNo1.Text;
             radioButton3.Checked = radioButton1.Checked;
             radioButton4.Checked = radioButton2.Checked;
-           
+            txtNic2.Text = txtNic1.Text;
         }
     }
 }
